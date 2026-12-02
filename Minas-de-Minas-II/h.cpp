@@ -27,20 +27,20 @@ int main() {
   vi v;
   cin >> n;
   REP(i, 0, n - 1) v.push_back(i + 1);
-  int l = n/2 - 1;
-  int r = n/2;
+  int l = n / 2 - 1;
+  int r = n / 2;
 
   // cout << " " << v[l] << " " << v[r];
   // REP(i, 0, n-1) cout << v[i] << " ";
 
   // cout << ENDL;
-  REP(i, 0, (n-1)/2) {
-      if (r < n)
-        cout << v[r] << " ";
-      if (l >= 0)
-        cout << v[l] << " ";
-      r++;
-      l--;
+  REP(i, 0, (n - 1) / 2) {
+    if (r < n)
+      cout << v[r] << " ";
+    if (l >= 0)
+      cout << v[l] << " ";
+    r++;
+    l--;
   }
   cout << ENDL;
   return 0;

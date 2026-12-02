@@ -7,19 +7,17 @@
 #define REP(i, a, b) for (int i = a; i <= b; i++)
 #define ENDL "\n"
 
-
 using namespace std;
 
 typedef long long ll;
 typedef pair<int, int> pii;
 typedef vector<int> vi;
 typedef vector<pii> vii;
-typedef vector<vi>vvi ;
+typedef vector<vi> vvi;
 
 const int POS_INF = 1e9;
 const int NEG_INF = -1e9;
 const int MOD = 1e9 + 7;
-
 
 unordered_map<string, int> p;
 
@@ -34,12 +32,11 @@ int main() {
   p["Dodecahedron"] = 12;
   p["Icosahedron"] = 20;
   cin >> n;
-  REP(i, 0, n-1){
+  REP(i, 0, n - 1) {
     cin >> s;
-    sum+=p[s];
+    sum += p[s];
   }
   cout << sum << ENDL;
-
 
   return 0;
 }

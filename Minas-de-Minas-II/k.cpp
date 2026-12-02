@@ -14,6 +14,7 @@ int main() {
       break;
     }
   }
-  if(!flag) cout << "Mal me quer" << "\n";
+  if (!flag)
+    cout << "Mal me quer" << "\n";
   return 0;
 }

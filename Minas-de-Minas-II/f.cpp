@@ -28,35 +28,35 @@ int main() {
       b[i] = 'B';
       i++;
       m--;
-    } else break;
+    } else
+      break;
   }
-  if (!(n % 2) && m && b[n-1] != 'B') {
+  if (!(n % 2) && m && b[n - 1] != 'B') {
     b[n - 1] = 'B';
     m--;
   }
-  if(m) {
+  if (m) {
     REP(i, 1, n - 1) {
       if (m && b[i] != 'B') {
         b[i] = 'B';
         i++;
         m--;
-      }else break;
+      } else
+        break;
     }
   }
 
-  for (int i = 0; i < n - 1; i++)
-  {
-      if (b[i] == 'B' && b[i + 1] == 'B') d++;
-
+  for (int i = 0; i < n - 1; i++) {
+    if (b[i] == 'B' && b[i + 1] == 'B')
+      d++;
   }
   cout << d << "\n";
 
-  for (int i = 0; i < n - 1; i++)
-  {
-      cout << b[i];
-      if (b[i] == 'B' && b[i + 1] == 'B')
-          cout << '|';
+  for (int i = 0; i < n - 1; i++) {
+    cout << b[i];
+    if (b[i] == 'B' && b[i + 1] == 'B')
+      cout << '|';
   }
-  cout << b[n-1] << "\n";
+  cout << b[n - 1] << "\n";
   return 0;
 }

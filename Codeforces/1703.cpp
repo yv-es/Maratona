@@ -10,33 +10,29 @@
 #define REP(i, a, b) for (int i = a; i <= b; i++)
 #define ENDL "\n"
 
-
 using namespace std;
 
 typedef long long ll;
 typedef pair<int, int> pii;
 typedef vector<int> vi;
 typedef vector<pii> vii;
-typedef vector<vi>vvi ;
+typedef vector<vi> vvi;
 
 const int POS_INF = 1e9;
 const int NEG_INF = -1e9;
 const int MOD = 1e9 + 7;
-
 
 int main() {
   FASTIO;
   int t;
   string s;
   cin >> t;
-  REP(i, 0, t-1){
+  REP(i, 0, t - 1) {
     cin >> s;
     // REP(j, 0, s.size()-1) s[j] = toupper(s[j]);
     transform(s.begin(), s.end(), s.begin(), ::toupper);
     cout << (s == "YES" ? "YES" : "NO") << ENDL;
   }
-  
-
 
   return 0;
 }

@@ -33,7 +33,7 @@ int main() {
   }
   bool jogada = false;
   while (n > 0) {
-    if (jogada) { 
+    if (jogada) {
       if (d.back() > d.front()) {
         sd += d.back();
         d.pop_back();

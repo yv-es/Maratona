@@ -20,9 +20,10 @@ int main() {
   if (s1c >= 100) {
     aux = s1c / 100;
     s1r += aux;
-	s1c%=100;
+    s1c %= 100;
   }
-  if (s1c >= 50) s1r+=1;
+  if (s1c >= 50)
+    s1r += 1;
   cout << min(s1r, s2r) << "\n";
   return 0;
 }
